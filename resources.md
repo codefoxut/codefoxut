@@ -21,3 +21,7 @@ Hacking Ones:
 
 Must Follow:
 [The-Cool-coders](https://github.com/The-Cool-Coders)
+
+
+Life & Productivity:
+> [How To Live Better](https://eternity4719.github.io/HowToLiveBetter/?sec=34) — A comprehensive life guide with 785 evidence-backed tips covering longevity, health, finance, career, and more.
